@@ -1,6 +1,6 @@
 {
   "name": "creator-core",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Shared creator profile (brand, voice, accounts, exclusions) that every other skill reads, plus a step-by-step how-to coach for beginners.",
   "author": {
     "name": "Tripathi Aditya Prakash (Adi)",

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>30 free Claude skills for creators, by Adi (Founday)</title>
+<meta name="description" content="30 free, MIT-licensed Claude skills for LinkedIn, X, Instagram, YouTube, podcasts and Notion. Explore the live map, then install them in Claude Code or claude.ai.">
+<link rel="canonical" href="https://tripathiadityap.github.io/claude-skills/">
+<meta property="og:title" content="30 free Claude skills for creators">
+<meta property="og:description" content="The skills Adi runs a podcast, a newsletter and daily reels on. Free, MIT-licensed.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tripathiadityap.github.io/claude-skills/">
+<meta property="og:image" content="https://tripathiadityap.github.io/claude-skills/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0706">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0706'/%3E%3Cpath d='M12 5Q5 16 12 27M20 5Q27 16 20 27' fill='none' stroke='%23FACC15' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#top"><b>(</b> claude-skills <b>)</b></a>
+  <nav aria-label="Primary"><a href="#map">Map</a><a href="#skills">Skills</a><a href="#install">Install</a><a href="#maker">Maker</a></nav>
+  <div class="tools">
+    <button id="openSearch" class="btn sm" aria-label="Search skills">Search <kbd>/</kbd></button>
+    <a class="btn sm solid" href="https://github.com/tripathiadityap/claude-skills">GitHub</a>
+  </div>
+</header>
+<main id="main">
+<section class="hero" id="top">
+  <div class="copy">
+    <p class="kick">30 skills // free // MIT</p>
+    <h1>The skills I run my content on. <em><b>(</b> take them <b>)</b></em></h1>
+    <p class="lede">Posts, reels, YouTube, podcast, newsletter and the Notion system under it all. Fill in one profile file and Claude writes like you, not like me.</p>
+    <div class="row"><a class="btn solid" href="#install">Get the skills</a><a class="btn" href="#map">Explore the map</a></div>
+  </div>
+  <figure class="stage" id="stage"><canvas aria-label="A 3D wireframe of two brackets with 30 skills drifting between them. Drag to turn it."></canvas></figure>
+</section>
+<section class="map" id="map">
+  <div class="maphead"><h2>The map</h2>
+    <p>Lines join each skill to its pack and to the skills it calls. Tap a point to see it. Drag to turn.</p>
+    <ul class="legend" id="legend"></ul></div>
+  <div class="graph" id="graph"></div>
+  <aside class="peek" id="peek" hidden aria-live="polite"></aside>
+</section>
+<section class="wrap" id="skills">
+  <h2>All 30 skills</h2>
+  <div class="filters"><input id="q" type="search" placeholder="Search: carousel, hook, podcast..." aria-label="Search skills"><div class="chips" id="chips"></div></div>
+  <p class="count" id="count" role="status"></p>
+  <div class="grid" id="grid"></div>
+</section>
+<section class="wrap" id="install">
+  <h2>Install it</h2>
+  <div class="steps">
+    <article><h3>In Claude Code</h3><p>Paste this in. Claude sorts out the rest.</p>
+      <pre id="c1">https://github.com/tripathiadityap/claude-skills
+
+Install the creator-core plugin and the packs I need from this marketplace, then help me fill in PROFILE.md.</pre><button class="btn sm" data-copy="c1">Copy</button></article>
+    <article><h3>In claude.ai</h3><p>Download the zips and upload them in Settings, under Capabilities, then Skills. Include <code>creator-profile</code>.</p>
+      <a class="btn sm solid" href="https://github.com/tripathiadityap/claude-skills/releases/latest/download/claude-skills-all.zip">Download all 30</a></article>
+    <article><h3>Then make it yours</h3><p>Fill in <code>PROFILE.md</code> once: your name, accounts, voice sample and what to never say. Every skill reads it first. About 5 minutes.</p>
+      <a class="btn sm" href="https://github.com/tripathiadityap/claude-skills/blob/main/plugins/creator-core/skills/creator-profile/PROFILE.md">Open PROFILE.md</a></article>
+  </div>
+  <p class="note">Nothing gets posted until you say yes. The skills write drafts. You do the posting.</p>
+</section>
+<section class="wrap maker" id="maker">
+  <h2>Made by Adi</h2>
+  <p>I'm Tripathi Aditya Prakash, founder of Founday. I host the ThatUnhingedGuy podcast, write The Practitioner and post reels on @talkaditalk. If you use these, tag me. I want to see what you make.</p>
+  <div class="row">
+    <a class="btn solid" href="https://www.instagram.com/talkaditalk/">@talkaditalk</a>
+    <a class="btn" href="https://www.instagram.com/foundayofficial/">@foundayofficial</a>
+    <a class="btn" href="https://x.com/tripathiadityap">X</a>
+    <a class="btn" href="https://www.linkedin.com/in/tripathiadityaprakash/">LinkedIn</a>
+    <a class="btn" href="https://www.youtube.com/@foundayofficial">YouTube</a>
+    <a class="btn" href="https://open.spotify.com/show/1DZXqmsDyH2FdJOeBdCoT6">Podcast</a>
+    <a class="btn" href="https://practitionerhq.substack.com">Newsletter</a>
+    <a class="btn" href="https://founday-sepia.vercel.app">Founday</a>
+  </div>
+</section>
+</main>
+<footer>MIT licence. Keep the credit when you share. Hook formulas adapted from <a href="https://github.com/sergebulaev">sergebulaev</a> (MIT).</footer>
+<dialog id="dlg" aria-labelledby="dlgT"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

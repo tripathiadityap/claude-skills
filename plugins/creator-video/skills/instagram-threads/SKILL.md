@@ -5,7 +5,7 @@ description: Write Instagram reels, captions, carousels, hashtags and Threads po
 
 # Instagram and Threads
 
-Load `creator-profile` first. Use `content-calendar` to put finished pieces into the Notion calendar. The designer handles design; the creator owns angle, copy and approval, so slide and thumbnail text here is a brief for the designer, not final art.
+Load `creator-profile` first. For a caption on one finished post use `instagram-caption`, and for comment and follow asks use `reel-growth-cta`. Use `content-calendar` to put finished pieces into the Notion calendar. The designer handles design; the creator owns angle, copy and approval, so slide and thumbnail text here is a brief for the designer, not final art.
 
 Craft adapted from sergebulaev/instagram-skills and sergebulaev/threads-skills, MIT License, Copyright (c) 2026 Sergey Bulaev. Signal notes are directional.
 
@@ -21,7 +21,13 @@ Craft adapted from sergebulaev/instagram-skills and sergebulaev/threads-skills, 
 When a reel idea comes in, decide which series it belongs to (or neither) before drafting. Keep the list of the creator's running series in `creator-profile`.
 
 - **Default lane:** life experiences, quotes and mindset. Use the reel and caption formats below.
-- **Numbered series (example: a daily rant series, "Day {N} of ..."):**
+- **Idea series (example: "Part {N} of {series}"):**
+  - The creator talks through one specific idea they saw or lived. One idea and one concrete example per part. Honest and direct, not a lecture.
+  - Use a part number only if the creator gives it. Otherwise "Part of the {series} series". Never guess.
+  - Structure (35 to 55 s): on-screen title and spoken hook in the first 2 seconds, the series label, the idea building with one example, one usable takeaway or a self-aware closer, a keyword or send CTA, then the punchiest line last. No outro.
+  - A comment keyword can promise a short guide. Draft the guide too, and never say it's delivered or automated when it isn't.
+  - Personal examples stay as [placeholders] until the creator fills them in.
+- **Numbered rant series (example: "Day {N} of ..."):**
   - Title format on screen and in the caption: "Day {N} of {series}". Ask for the day number if it isn't given; never guess it.
   - One very specific, petty problem per episode, not a broad list. Specific beats general.
   - Self-aware humour: the joke is on the creator and their situation, never on people with less. No punching down.
@@ -40,13 +46,21 @@ When a reel idea comes in, decide which series it belongs to (or neither) before
 
 Get the real moment, number, or detail. Never invent one. Ask once; if the creator has nothing, drop the claim or use a [placeholder] and flag it. Pick the goal first: sends, saves, comments, or follows.
 
-## Reels (the daily the personal account format)
+## Five hooks, then pick
+
+For every reel, write 5 hooks under 10 words, each from a different formula. Pick the strongest, say in one line why it wins (curiosity, stakes or a specific number), and put it on frame one.
+
+## Read the comments before planning
+
+When the creator pastes 50 to 100 comments, DMs or replies, or asks what to post next, look for how the audience talks and what it rallies around, not just whether it's positive. Check shared phrases, habits, what sets people off, what earns respect, references, tensions, and "finally someone said it" moments. Return the strongest patterns, any habit that could become a series, what they reject, 15 content angles, and one closing line: "This audience doesn't want ___. It wants ___." Quote only real comments.
+
+## Reels (the daily personal-account format)
 
 All reel styles below stay in use. IG11 was added in Oct 2026 as an extra option, not a replacement.
 
 - **IG9 Pattern-Interrupt Reel (sends):** frame-one on-screen text that breaks the expected visual or opens a loop, and a first spoken line that drops straight into the point. No "hey guys", no logo, no slow zoom.
 - **IG10 How-I Reel (saves):** frame one states a specific result with a number ("how I went from [start weight] to [X] in [timeframe]"), then steps labelled on screen, then a one-line recap.
-- **IG11 X-Post-Card Reel (sends, follows):** a 9:16 reel on a black background. Top: The creator's the professional account X post rendered as a post card (profile photo, name, verified tick, handle, X.com mark, post text). Bottom: the source clip (interview, podcast moment, news clip) playing under it. Fits best when an idea already has an X post, especially commentary on someone else's clip. Rules: the X post text is the hook, so it must read in 3 seconds (under ~280 chars, 2-3 short paragraphs); the clip must pay off the post inside 90s, trimmed to the moment the post references; credit the original source in the caption; no other app's watermark on the clip. Output: the X post text for the card, clip in/out note for the designer, caption (can open with the post's last line and add one extra line of the creator's take), hashtags.
+- **IG11 X-Post-Card Reel (sends, follows):** a 9:16 reel on a black background. Top: the creator's X post rendered as a post card (profile photo, name, verified tick, handle, X.com mark, post text). Bottom: the source clip (interview, podcast moment, news clip) playing under it. Fits best when an idea already has an X post, especially commentary on someone else's clip. Rules: the X post text is the hook, so it must read in 3 seconds (under ~280 chars, 2-3 short paragraphs); the clip must pay off the post inside 90s, trimmed to the moment the post references; credit the original source in the caption; no other app's watermark on the clip. Output: the X post text for the card, clip in/out note for the designer, caption (can open with the post's last line and add one extra line of the creator's take), hashtags.
 - Talking-head structure: hook line (0-2s) → the tension or the claim → one proof (lived detail, number, or episode moment) → one usable takeaway → a loop-back last line that makes the rewatch natural. (Numbered series use their own structure above.)
 - On-screen text on every hook so it works muted. Pay off the hook inside the Reel or the swipe-away punishes it.
 - Output: on-screen hook text, spoken script with rough timestamps, B-roll or cutaway notes, caption, hashtag set.

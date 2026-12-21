@@ -5,7 +5,7 @@ description: Edit raw selfie or talking-head clips into finished Instagram reels
 
 # Talking-head reel edit
 
-The creator drops raw clips and wants finished, postable reels. Do it end to end without asking: cut, clean, caption, add graphics, render, deliver, log. Load `creator-profile` first (fonts, colours, accounts, caption footer). This skill is for the personal account; explainer reels for the brand account use `explainer-reel`.
+The creator drops raw clips and wants finished, postable reels. Do it end to end without asking: cut, clean, caption, add graphics, render, deliver, log. Load `creator-profile` first (fonts, colours, accounts, caption footer). This skill is for the creator's own vertical clips. Not sure which edit it is? `video-edit-router` decides: horizontal video goes to `youtube-video-edit`, someone else's link to `explainer-reel`, a day of casual clips to `vlog-edit`.
 
 Tools: `ffmpeg`, `faster-whisper`, Python with Pillow and numpy. Optional: `noisereduce` or RNNoise for voice cleanup, MediaPipe for person cut-outs. Bring your own renderer; this skill defines the style and the rules, not a specific code base.
 
@@ -15,8 +15,8 @@ If the creator keeps a `STYLE_GUIDE.md` (and image or sound libraries), read it 
 
 ## Pipeline
 
-1. **Ingest.** Fix rotation first (test `transpose=1` vs `transpose=2` on one frame if frames look sideways). Normalise to 1080x1920, 30 fps.
-2. **Clean the voice on every clip:** declick, spectral noise reduction (noise profile from the quietest frames), EQ and light compression, loudness normalise to about -16 LUFS, gate after normalising. Stronger settings for wind or traffic.
+1. **Ingest.** Read the rotation side data, not just width and height: a phone clip stored as 3840x2160 with rotation 90 is vertical. Fix rotation first (test `transpose=1` vs `transpose=2` on one frame if frames look sideways). Normalise to 1080x1920, 30 fps, and never stretch a face to fit.
+2. **Clean the voice on every clip:** declick, spectral noise reduction (noise profile from the quietest frames), EQ and light compression, then a clarity pass and loudness: `highpass=f=80,equalizer=f=3000:t=q:w=1.2:g=3,deesser,acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2,loudnorm=I=-14:TP=-1:LRA=9`. Gate after normalising. Stronger noise reduction for wind or traffic.
 3. **Transcribe** with word timestamps (Whisper `small` or `medium`). Re-transcribe unclear slices with an `initial_prompt` listing likely names and terms.
 4. **Cut.**
    - Keep the last complete take when a line is repeated or restarted.
@@ -29,9 +29,10 @@ If the creator keeps a `STYLE_GUIDE.md` (and image or sound libraries), read it 
    - **Hook title:** plain white sans (the profile's headline font), on frame one, readable muted.
    - **Subtitles:** 1 to 3 words at a time, timed to the word, in the profile's caption colour with a thin outline. No word-by-word pop, no glow. Fix what the speaker meant, not what they mumbled.
    - Not every text needs a box. Mix box-free callouts with a few boxed keyword hits.
-7. **Graphics (2 to 4 per reel, never everywhere).** Image cards that keep the image's own aspect ratio; a real photo card whenever the speaker names a person (openly licensed photos only); logos when a tool or app is named; one punch-in for the punchline (1.06 to 1.10x; one hard 1.3x punch at most). Lists, cheat sheets and guides become your own animated inserts, never a static screenshot of someone else's graphic.
-8. **Sound.** Sound effects only where something visibly lands, never two within 0.4 s. Music optional, low (around -22 dB) and ducked hard under the voice.
+7. **Graphics (2 to 4 per reel, never everywhere).** Image cards that keep the image's own aspect ratio; a real photo card whenever the speaker names a person (openly licensed photos only); logos when a tool or app is named; one punch-in for the punchline (1.06 to 1.10x; one hard 1.3x punch at most). Lists, cheat sheets and guides become your own animated inserts, never a static screenshot of someone else's graphic. **Every named term, title or tool gets its own visual on the word that names it:** an explainer card for a term (the word, a one-line meaning, a small drawing), your own title card for a film or book (not the official poster), a logo for an app. A plain text list over a face is not a visual.
+8. **Sound.** Sound effects only where something visibly lands, never two within 0.4 s. A soft music bed at about -24 dB, ducked hard under the voice (`sidechaincompress=threshold=0.02:ratio=10:attack=20:release=600`). The voice sits 14 to 18 dB above it. If they compete, lower the music, never the voice.
 9. **Follow nudges:** "+ Follow @handle" two or three times (mid-reel after a strong point and on the closing line).
+   **Corner logo** (only if the profile has one): about 140 px, top right, fading in after the hook. Check it against every card, callout and title. If something lands there, fade the logo out for that moment.
 10. **Render** with x264 `-preset veryfast`, CRF about 20. Also write an `.srt` (2 to 3 words per caption).
 11. **QC.** A frame every 2 to 3 seconds of the final file: captions off the mouth, nothing cut off, nothing in the unsafe zones, lip sync after every cut, voice runs to the last frame.
 
@@ -41,7 +42,9 @@ The app covers the top ~250 px, the bottom ~420 px and a right rail of buttons (
 
 ## Animation feel
 
-Lots of motion, all of it soft: callouts slide up with a light overshoot, cards pop or drop and float, gentle push-ins. No screen shake, no flash on every callout, at most two fullscreen cutaways. Smooth beats flashy.
+Lots of motion, all of it soft: callouts slide up with a light overshoot, cards pop or drop and float, gentle push-ins. No screen shake, no flash on every callout, at most two fullscreen cutaways. Smooth beats flashy. Ease every move, never scale anything up from zero, and use at most two showpiece effects per reel. Hand-drawn marks (circles, arrows, underlines) look better stepped at 12 fps with a slight wobble than perfectly smooth.
+
+Keep the film look bright enough for a phone outdoors: no stacked dark overlays, light grain, soft vignette. Fix any frame where the subject is small, dark or hard to read.
 
 ## Standing rules
 

@@ -1,13 +1,15 @@
-# Claude Skills for Creators: 25 free skills for Claude Code and claude.ai
+# Claude Skills for Creators: 30 free skills for Claude Code and claude.ai
 
-![Claude Skills for Creators](assets/banner.svg)
+[![Claude Skills for Creators](assets/banner.svg)](https://tripathiadityap.github.io/claude-skills/)
+
+**[Explore all 30 skills on the live map →](https://tripathiadityap.github.io/claude-skills/)**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-FACC15?style=flat-square&labelColor=0a0706)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-25-FACC15?style=flat-square&labelColor=0a0706)](#all-25-skills)
+[![Skills](https://img.shields.io/badge/skills-30-FACC15?style=flat-square&labelColor=0a0706)](#all-30-skills)
 [![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin_marketplace-FACC15?style=flat-square&labelColor=0a0706)](#install-in-30-seconds)
 [![claude.ai](https://img.shields.io/badge/claude.ai-skill_zips-FACC15?style=flat-square&labelColor=0a0706)](https://github.com/tripathiadityap/claude-skills/releases/latest)
 
-These are 25 Claude skills that run a creator's week: LinkedIn and X posts, Instagram reels and carousels, YouTube packaging, podcast episodes, a newsletter, and the Notion pipeline underneath it all. They're free, MIT-licensed, and need no signup and no API key.
+These are 30 Claude skills that run a creator's week: LinkedIn and X posts, Instagram reels and carousels, YouTube packaging, podcast episodes, a newsletter, and the Notion pipeline underneath it all. They're free, MIT-licensed, and need no signup and no API key.
 
 Here's what they actually do:
 
@@ -15,11 +17,12 @@ Here's what they actually do:
 - One takes a single podcast episode and returns titles, show notes, chapters, 2 to 4 clip picks, Shorts, a newsletter angle and a LinkedIn and X post.
 - One edits raw selfie clips into reels under 60 seconds, with film grade, word-timed subtitles and Instagram's safe zones handled.
 - One fact-checks a viral clip against the original source and turns the gap into a "real story" explainer reel.
+- One looks at whatever video you drop in and picks the right edit: reel, YouTube, explainer or vlog.
 - One runs your afternoon: calendar, inbox, content pipeline, podcast gaps and sales follow-ups, plus one idea written for every platform.
 
 **Nothing gets posted until you say yes.** These skills write the drafts. You do the posting.
 
-I built them to run my own podcast, newsletter and Instagram accounts, then pulled every personal detail out into one profile file. You fill that file in once and all 25 skills sound like you.
+I built them to run my own podcast, newsletter and Instagram accounts, then pulled every personal detail out into one profile file. You fill that file in once and all 30 skills sound like you.
 
 ## Install in 30 seconds
 
@@ -62,6 +65,8 @@ Every skill is a plain `SKILL.md` folder, so it also loads in other agents that 
 - "Write a LinkedIn post about this, goal is comments."
 - "Watch this reel and tell me why the hook works."
 - "Edit these three clips into reels."
+- "Here's my day. Make it a vlog."
+- "Write the caption for this carousel."
 - "Check the content calendar."
 - "Run the afternoon run."
 - "Prep me for Thursday's guest: [name, links]."
@@ -86,7 +91,7 @@ Every skill is a plain `SKILL.md` folder, so it also loads in other agents that 
 
 Open [`PROFILE.md`](plugins/creator-core/skills/creator-profile/PROFILE.md) and replace every `[fill in]`. It takes about 5 minutes, and you can delete whatever you don't use. The skills never hardcode anyone's details. When the profile has a gap, they ask you once.
 
-## All 25 skills
+## All 30 skills
 
 ### creator-writing: posts, newsletter, outreach
 
@@ -108,10 +113,15 @@ Open [`PROFILE.md`](plugins/creator-core/skills/creator-profile/PROFILE.md) and 
 | [`instagram-threads`](plugins/creator-video/skills/instagram-threads/SKILL.md) | Reels, captions, carousels, hashtags and Threads posts from 11 Instagram formulas, with designer briefs |
 | [`youtube-packaging`](plugins/creator-video/skills/youtube-packaging/SKILL.md) | YouTube titles, thumbnail briefs, opening hooks, descriptions with chapters and channel audits (11 formulas) |
 | [`talking-head-reel-edit`](plugins/creator-video/skills/talking-head-reel-edit/SKILL.md) | Raw selfie clips into finished reels under 60 seconds: voice cleanup, film look, subtitles and safe zones |
-| [`explainer-reel`](plugins/creator-video/skills/explainer-reel/SKILL.md) | Fact-checked "real story" reels that compare the viral claim with the original source |
+| [`explainer-reel`](plugins/creator-video/skills/explainer-reel/SKILL.md) | Fact-checked "real story" reels: a hook that hints, the source clip, and real shots matched to each word |
 | [`film-doc-edit`](plugins/creator-video/skills/film-doc-edit/SKILL.md) | A quiet documentary style for founder stories, in 16:9 and 9:16 |
 | [`watch-video`](plugins/creator-video/skills/watch-video/SKILL.md) | Downloads a reel or video, transcribes it locally with Whisper and breaks down its hook beat by beat |
 | [`youtube-transcript-moments`](plugins/creator-video/skills/youtube-transcript-moments/SKILL.md) | Full YouTube transcripts plus three timestamped moments per video, with deep links |
+| [`video-edit-router`](plugins/creator-video/skills/video-edit-router/SKILL.md) | **New.** Looks at what you sent and picks the right edit: reel, YouTube, explainer or vlog. Catches sideways phone clips |
+| [`vlog-edit`](plugins/creator-video/skills/vlog-edit/SKILL.md) | **New.** A day, a trip or a launch turned into a horizontal and a vertical vlog, with two looks and a ready LUT |
+| [`youtube-video-edit`](plugins/creator-video/skills/youtube-video-edit/SKILL.md) | **New.** Raw talking video to a film-look YouTube edit, with platform cards, clean voice and a thumbnail from the edit |
+| [`instagram-caption`](plugins/creator-video/skills/instagram-caption/SKILL.md) | **New.** Reads every slide first, then writes one caption with a hook that works in 125 characters |
+| [`reel-growth-cta`](plugins/creator-video/skills/reel-growth-cta/SKILL.md) | **New.** Comment-keyword asks with one specific payoff, a series promise, the pinned comment and the DM |
 
 ### creator-podcast
 

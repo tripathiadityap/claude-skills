@@ -5,7 +5,7 @@ Fill in every `[fill in]`. Delete any block you do not use.
 ## Who
 
 - **Creator name / short name:** [fill in]
-- **One-line positioning:** [fill in, e.g. "Data scientist by day, podcast host and newsletter writer by night"]
+- **One-line positioning:** [fill in, e.g. "Founder of a small media studio, podcast host and newsletter writer"]
 - **Brand / network name:** [fill in]
 - **Tagline:** [fill in]
 - **Audience:** [fill in: who you write for, and who you are not for]
@@ -56,12 +56,20 @@ Fill in every `[fill in]`. Delete any block you do not use.
 - Colours: [fill in, e.g. background #0a0706, accent #FACC15]
 - Fonts: [fill in: headline, body, captions]
 - Signature device: [fill in, e.g. accent-coloured ( ) around keywords]
+- Corner logo for videos: [fill in the file path, or "none"]
 
 ## Standard footers (copied word for word)
 
 - Newsletter footer: [fill in]
 - Brand-account caption footer: [fill in]
 - Personal-account caption footer: [fill in]
+- Designer credit line, and which account it goes on: [fill in, or "none"]
+
+## Growth asks (for the reel and caption skills)
+
+- Comment keyword: [fill in, e.g. STORY or GUIDE]
+- What the auto-DM sends: [fill in: the link, or "I reply by hand"]
+- Series promise: [fill in, one line you can keep, e.g. "a founder story every day"]
 
 ## What you sell (for sales and outreach skills)
 
@@ -88,4 +96,5 @@ Fill in every `[fill in]`. Delete any block you do not use.
 - Notion podcast episode library data source: [fill in]
 - Notion second-brain databases: Quick Capture [fill in], Daily Notes [fill in], Knowledge Library [fill in], Meeting Notes [fill in], Weekly Reviews [fill in], Decisions [fill in]
 - Drive folder for finished captions: [fill in]
+- Edit tracker, if several chats edit at once: [fill in, or "none"]
 - Voice clone (ElevenLabs voice ID, never the API key): [fill in]

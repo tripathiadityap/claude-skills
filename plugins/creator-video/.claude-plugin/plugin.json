@@ -1,7 +1,7 @@
 {
   "name": "creator-video",
-  "version": "1.0.0",
-  "description": "Instagram and Threads, YouTube packaging, talking-head reel editing, fact-checked explainer reels, documentary-style edits, watching videos and pulling timestamped transcript moments.",
+  "version": "1.1.0",
+  "description": "Instagram and Threads, captions, reel CTAs, YouTube packaging and edits, talking-head reels, vlogs, fact-checked explainer reels, documentary-style edits, a video edit router, watching videos and pulling timestamped transcript moments.",
   "author": {
     "name": "Tripathi Aditya Prakash (Adi)",
     "url": "https://x.com/tripathiadityap"
@@ -17,6 +17,9 @@
     "instagram",
     "youtube",
     "podcast",
-    "notion"
+    "notion",
+    "reels",
+    "vlog",
+    "video-editing"
   ]
 }
